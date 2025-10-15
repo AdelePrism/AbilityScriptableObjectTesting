@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cf65ef5f4f1fd2408a21e1907bc967c, type: 3}
+  m_Name: Thunderous Smite
+  m_EditorClassIdentifier: 
+  targets: []
+  effects:
+  - rid: 7230541996622872584
+  - rid: 7230541996622872585
+  - rid: 7230541996622872586
+  references:
+    version: 2
+    RefIds:
+    - rid: 7230541996622872584
+      type: {class: ChangeHealth, ns: , asm: Assembly-CSharp}
+      data:
+        change: 16
+        canCrit: 1
+        critChance: 5
+    - rid: 7230541996622872585
+      type: {class: Move, ns: , asm: Assembly-CSharp}
+      data:
+        moveType: 1
+        staticDirection: {x: 0, y: 0, z: 0}
+    - rid: 7230541996622872586
+      type: {class: ChangeHealth, ns: , asm: Assembly-CSharp}
+      data:
+        change: -39
+        canCrit: 1
+        critChance: 57
